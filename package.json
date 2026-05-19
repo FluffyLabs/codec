@@ -16,7 +16,7 @@
   "dependencies": {
     "@fluffylabs/shared-ui": "^0.8.2",
     "@typeberry/lib": "^0.6.0",
-    "lucide-react": "^1.14.0",
+    "lucide-react": "^1.16.0",
     "react": "^19.2.5",
     "react-dom": "^19.2.6",
     "react-router-dom": "^7.15.0"
